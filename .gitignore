@@ -25,3 +25,5 @@ mtkloader/*.img
 *.dylib
 __pycache__/
 .DS_Store
+
+rea-output/
